@@ -1,0 +1,8 @@
+# Données d'exécution (comptes, salons, parties en cours)
+data/users.json
+data/salons.json
+data/games/*.json
+
+# Fichiers système
+.DS_Store
+Thumbs.db

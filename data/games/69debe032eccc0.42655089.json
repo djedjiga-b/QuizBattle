@@ -1,0 +1,64 @@
+{
+    "id": "69debe032eccc0.42655089",
+    "salon_id": "69debdf8f11981.40476508",
+    "phase": "finale",
+    "status": "finished",
+    "players": [
+        {
+            "user_id": "69da769ee2f712.86664341",
+            "username": "khalil",
+            "avatar": "avatar2.svg",
+            "score": 11,
+            "qualified": false,
+            "eliminated": false
+        },
+        {
+            "user_id": "69da7ddf1d1464.69490602",
+            "username": "djedji",
+            "avatar": "avatar7.svg",
+            "score": 13,
+            "qualified": false,
+            "eliminated": false
+        }
+    ],
+    "round": 1,
+    "question_number": 8,
+    "used_question_ids": [
+        "f7",
+        "f43",
+        "f25",
+        "f22",
+        "f45",
+        "f29",
+        "f20",
+        "f34"
+    ],
+    "current_question": {
+        "id": "f34",
+        "text": "Cet organe de taille de la main gauche, situé dans la cage thoracique entre les deux poumons, est le moteur du système circulatoire humain, battant en moyenne 70 fois par minute pendant toute la vie.",
+        "word_count": 35,
+        "choices": [
+            "Le poumon",
+            "Le diaphragme",
+            "La rate",
+            "Le thymus",
+            "Le cœur"
+        ],
+        "answer": 4,
+        "display_started_at": null,
+        "display_elapsed": 17.90622091293335,
+        "status": "transition",
+        "buzzer_user_id": null,
+        "buzzer_at": null,
+        "wrong_buzzers": [
+            "69da769ee2f712.86664341"
+        ],
+        "transition_at": 1776205481.999721,
+        "buzzed_quarters": {
+            "69da769ee2f712.86664341": [
+                1
+            ]
+        }
+    },
+    "winner_id": "69da7ddf1d1464.69490602"
+}

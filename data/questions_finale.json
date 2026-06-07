@@ -1,0 +1,302 @@
+[
+  {
+    "id": "f1",
+    "text": "Je suis l'élément chimique le plus léger et le plus abondant de l'univers, de symbole H, composant principal du Soleil, de l'eau et de la quasi-totalité des molécules organiques.",
+    "choices": ["L'hélium", "L'oxygène", "L'hydrogène", "Le carbone", "L'azote"],
+    "answer": 2
+  },
+  {
+    "id": "f2",
+    "text": "Ce philosophe grec de l'Antiquité, élève de Socrate et maître d'Aristote, a fondé l'Académie d'Athènes et développé la théorie du monde des Idées et de la caverne.",
+    "choices": ["Épicure", "Pythagore", "Socrate", "Platon", "Héraclite"],
+    "answer": 3
+  },
+  {
+    "id": "f3",
+    "text": "Je suis la neuvième planète du système solaire, déclassée en 2006 par l'Union Astronomique Internationale et désormais considérée comme planète naine, découverte en 1930 par Clyde Tombaugh.",
+    "choices": ["Uranus", "Neptune", "Éris", "Pluton", "Cérès"],
+    "answer": 3
+  },
+  {
+    "id": "f4",
+    "text": "Cet os du corps humain, le plus long et le plus solide, relie la hanche au genou, supporte l'intégralité du poids corporel et peut résister à une force de plusieurs centaines de kilos.",
+    "choices": ["Le tibia", "Le péroné", "L'humérus", "Le radius", "Le fémur"],
+    "answer": 4
+  },
+  {
+    "id": "f5",
+    "text": "Cette langue morte de l'Empire romain est encore enseignée dans les lycées du monde entier, est la base des langues romanes comme le français, l'espagnol, l'italien et reste la langue officielle du Vatican.",
+    "choices": ["Le grec ancien", "Le latin", "Le sanskrit", "L'araméen", "Le copte"],
+    "answer": 1
+  },
+  {
+    "id": "f6",
+    "text": "Ce physicien allemand dont le nom désigne l'unité de fréquence des ondes, a démontré l'existence des ondes électromagnétiques prédites par Maxwell en les produisant artificiellement en 1887.",
+    "choices": ["Nikola Tesla", "James Watt", "André-Marie Ampère", "Heinrich Hertz", "Alessandro Volta"],
+    "answer": 3
+  },
+  {
+    "id": "f7",
+    "text": "Cet organe vital interne situé dans l'abdomen, le plus lourd du corps humain avec 1,5 kg, filtre le sang, produit la bile, stocke le glycogène et assure plus de 500 fonctions métaboliques.",
+    "choices": ["Le rein", "Le pancréas", "La rate", "Le poumon", "Le foie"],
+    "answer": 4
+  },
+  {
+    "id": "f8",
+    "text": "Ce mathématicien grec de l'Antiquité, père de la géométrie euclidienne, a démontré que le nombre de nombres premiers est infini et a écrit les Éléments, manuel de référence pendant deux millénaires.",
+    "choices": ["Pythagore", "Archimède", "Euclide", "Thalès", "Ératosthène"],
+    "answer": 2
+  },
+  {
+    "id": "f9",
+    "text": "Cette danse de couple originaire d'Argentine et d'Uruguay à la fin du XIXe siècle, caractérisée par des mouvements passionnés et une posture particulière, a été inscrite au patrimoine immatériel de l'UNESCO en 2009.",
+    "choices": ["La samba", "Le flamenco", "La cumbia", "Le tango", "La rumba"],
+    "answer": 3
+  },
+  {
+    "id": "f10",
+    "text": "Je suis la monnaie officielle du Japon depuis le XIXe siècle, de symbole ¥, troisième monnaie de réserve mondiale après le dollar et l'euro, et valeur refuge en période de crise économique mondiale.",
+    "choices": ["Le won", "Le yuan", "Le baht", "Le ringgit", "Le yen"],
+    "answer": 4
+  },
+  {
+    "id": "f11",
+    "text": "Cette particule subatomique découverte en 1897 par Joseph John Thomson, de charge négative, gravite autour du noyau atomique et est responsable des liaisons chimiques entre les atomes.",
+    "choices": ["Le proton", "Le neutron", "Le quark", "L'électron", "Le positron"],
+    "answer": 3
+  },
+  {
+    "id": "f12",
+    "text": "Cet explorateur génois au service de l'Espagne a débarqué aux Bahamas en octobre 1492, pensant avoir atteint les Indes, ouvrant ainsi une ère de colonisation du continent américain.",
+    "choices": ["Amerigo Vespucci", "Fernando de Magellan", "Vasco de Gama", "Christophe Colomb", "Juan Ponce de León"],
+    "answer": 3
+  },
+  {
+    "id": "f13",
+    "text": "Ce savant polonais a publié en 1543 son modèle héliocentrique du système solaire, défiant l'Église et la vision géocentrique dominante depuis Ptolémée, révolutionnant ainsi l'astronomie occidentale.",
+    "choices": ["Johannes Kepler", "Galileo Galilei", "Tycho Brahé", "Nicolas Copernic", "Isaac Newton"],
+    "answer": 3
+  },
+  {
+    "id": "f14",
+    "text": "Je suis le plus grand océan du monde, couvrant plus d'un tiers de la surface terrestre, bordé par l'Asie, l'Australie, les Amériques et l'Arctique, et abritant la fosse des Mariannes.",
+    "choices": ["L'océan Atlantique", "L'océan Indien", "L'océan Arctique", "L'océan Austral", "L'océan Pacifique"],
+    "answer": 4
+  },
+  {
+    "id": "f15",
+    "text": "Cette romancière britannique du XIXe siècle, auteure de 'Middlemarch' et 'Le Moulin sur la Floss', publiait sous un pseudonyme masculin pour être prise au sérieux dans un monde littéraire dominé par les hommes.",
+    "choices": ["Jane Austen", "Charlotte Brontë", "Mary Shelley", "George Eliot", "Virginia Woolf"],
+    "answer": 3
+  },
+  {
+    "id": "f16",
+    "text": "Ce composé chimique de formule NaCl, essentiel à la vie humaine, est utilisé comme condiment et conservateur depuis l'Antiquité, et a même servi de monnaie de paiement dans certaines civilisations.",
+    "choices": ["Le bicarbonate de soude", "Le chlore", "Le sel de table", "Le sucre de canne", "Le borax"],
+    "answer": 2
+  },
+  {
+    "id": "f17",
+    "text": "Cette constellation visible dans les deux hémisphères, reconnaissable à sa forme d'W ou de M selon la saison, porte le nom d'une reine éthiopienne de la mythologie grecque punie par Poséidon.",
+    "choices": ["Andromède", "Cassiopée", "Persée", "Céphée", "Pégase"],
+    "answer": 1
+  },
+  {
+    "id": "f18",
+    "text": "Ce métal précieux de numéro atomique 79, symbole Au, inaltérable et malléable, est utilisé en joaillerie, en électronique et comme valeur refuge depuis l'Antiquité par toutes les civilisations.",
+    "choices": ["L'argent", "Le platine", "Le palladium", "L'or", "Le cuivre"],
+    "answer": 3
+  },
+  {
+    "id": "f19",
+    "text": "Cet architecte français du XIXe siècle a conçu le monument éponyme inauguré en 1889 pour l'Exposition universelle de Paris, structure en fer qui devint le symbole mondial de la capitale française.",
+    "choices": ["Haussmann", "Le Corbusier", "Gustave Eiffel", "Viollet-le-Duc", "Charles Garnier"],
+    "answer": 2
+  },
+  {
+    "id": "f20",
+    "text": "Ce processus biologique par lequel les plantes vertes convertissent le dioxyde de carbone et l'eau en glucose grâce à l'énergie solaire, en dégageant de l'oxygène comme sous-produit, est à la base de toute chaîne alimentaire.",
+    "choices": ["La respiration cellulaire", "La fermentation", "La photosynthèse", "La transpiration", "La germination"],
+    "answer": 2
+  },
+  {
+    "id": "f21",
+    "text": "Ce royaume d'Afrique subsaharienne, aujourd'hui disparu, était célèbre au Moyen Âge pour ses immenses richesses en or et en sel, son université de Tombouctou et son empereur Mansa Moussa considéré comme le plus riche de l'histoire.",
+    "choices": ["Le royaume du Kongo", "L'Empire aksumite", "L'Empire du Mali", "Le royaume du Zimbabwe", "L'Empire songhaï"],
+    "answer": 2
+  },
+  {
+    "id": "f22",
+    "text": "Ce théorème mathématique fondamental affirme que dans tout triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés, et porte le nom du philosophe grec qui en est supposément l'auteur.",
+    "choices": ["Le théorème de Thalès", "Le théorème d'Euclide", "Le théorème de Pythagore", "Le théorème d'Archimède", "Le théorème de Fermat"],
+    "answer": 2
+  },
+  {
+    "id": "f23",
+    "text": "Ce compositeur autrichien du classicisme, surnommé 'le père de la symphonie', a écrit plus de 100 symphonies, plus de 60 quatuors à cordes et a été le professeur de Beethoven et l'ami de Mozart.",
+    "choices": ["Franz Schubert", "Georg Friedrich Haendel", "Joseph Haydn", "Antonio Vivaldi", "Johann Sebastian Bach"],
+    "answer": 2
+  },
+  {
+    "id": "f24",
+    "text": "Je suis la plus longue chaîne de montagnes du monde, s'étendant sur 7 000 km le long de la côte ouest de l'Amérique du Sud, abritant l'Aconcagua, le plus haut sommet des Amériques.",
+    "choices": ["La Sierra Madre", "Les Rocheuses", "Les Andes", "Les Appalaches", "La cordillère Blanche"],
+    "answer": 2
+  },
+  {
+    "id": "f25",
+    "text": "Cet auteur français du XIXe siècle a écrit 'Les Misérables', 'Notre-Dame de Paris' et 'Les Contemplations', il fut aussi député, pair de France et ardent défenseur des droits humains.",
+    "choices": ["Honoré de Balzac", "Gustave Flaubert", "Émile Zola", "Victor Hugo", "Alexandre Dumas"],
+    "answer": 3
+  },
+  {
+    "id": "f26",
+    "text": "Ce phénomène optique atmosphérique se produit lorsque la lumière solaire est réfractée, réfléchie et dispersée par des gouttelettes d'eau en suspension dans l'atmosphère, formant un arc aux sept couleurs dans le ciel.",
+    "choices": ["L'aurore boréale", "La réfraction", "L'arc-en-ciel", "Le halo solaire", "Le mirage"],
+    "answer": 2
+  },
+  {
+    "id": "f27",
+    "text": "Ce virus à ARN responsable d'une pandémie en 2020 appartient à la famille des coronavirus, provoque une maladie respiratoire nommée COVID-19 et a entraîné un confinement mondial sans précédent dans l'histoire moderne.",
+    "choices": ["Le virus Ebola", "Le virus de la grippe H1N1", "Le SARS-CoV-1", "Le SARS-CoV-2", "Le virus Zika"],
+    "answer": 3
+  },
+  {
+    "id": "f28",
+    "text": "Cette guerre de 1914 à 1918, aussi appelée Grande Guerre, a causé environ 20 millions de morts, a vu s'affronter la Triple Entente et les Empires centraux, et s'est terminée par le traité de Versailles.",
+    "choices": ["La guerre de Crimée", "La guerre franco-prussienne", "La Première Guerre mondiale", "La Seconde Guerre mondiale", "La guerre des Boers"],
+    "answer": 2
+  },
+  {
+    "id": "f29",
+    "text": "Ce scientifique écossais a découvert la pénicilline en 1928 en observant qu'une moisissure du genre Penicillium détruisait des bactéries dans une boîte de Petri, révolutionnant la médecine avec les antibiotiques.",
+    "choices": ["Louis Pasteur", "Robert Koch", "Paul Ehrlich", "Alexander Fleming", "Joseph Lister"],
+    "answer": 3
+  },
+  {
+    "id": "f30",
+    "text": "Je suis le symbole chimique de l'or dans le tableau périodique des éléments, dérivé du latin 'aurum', utilisé en chimie, physique et toutes les sciences pour désigner cet élément précieux.",
+    "choices": ["Or", "Go", "Au", "Ag", "Gl"],
+    "answer": 2
+  },
+  {
+    "id": "f31",
+    "text": "Cette île volcanique de l'Atlantique Nord est le pays le plus septentrional d'Europe continentale, connue pour ses geysers, ses aurores boréales, ses piscines géothermiques et sa capitale Reykjavik.",
+    "choices": ["Les îles Féroé", "Le Groenland", "La Norvège", "L'Islande", "Le Svalbard"],
+    "answer": 3
+  },
+  {
+    "id": "f32",
+    "text": "Ce peintre espagnol cofondateur du cubisme, auteur de 'Guernica', du 'Portrait de Gertrude Stein' et des 'Demoiselles d'Avignon', est considéré comme l'un des artistes les plus influents du XXe siècle.",
+    "choices": ["Salvador Dalí", "Joan Miró", "Georges Braque", "Pablo Picasso", "Juan Gris"],
+    "answer": 3
+  },
+  {
+    "id": "f33",
+    "text": "Ce phénomène géophysique résulte du mouvement des plaques tectoniques et libère de l'énergie sous forme d'ondes sismiques, pouvant provoquer des tsunamis, des glissements de terrain et l'effondrement de bâtiments.",
+    "choices": ["Une éruption volcanique", "Un cyclone tropical", "Un tremblement de terre", "Une avalanche", "Un raz-de-marée"],
+    "answer": 2
+  },
+  {
+    "id": "f34",
+    "text": "Cet organe de taille de la main gauche, situé dans la cage thoracique entre les deux poumons, est le moteur du système circulatoire humain, battant en moyenne 70 fois par minute pendant toute la vie.",
+    "choices": ["Le poumon", "Le diaphragme", "La rate", "Le thymus", "Le cœur"],
+    "answer": 4
+  },
+  {
+    "id": "f35",
+    "text": "Cette technique informatique consiste à chiffrer des données à l'aide d'une clé publique et à les déchiffrer avec une clé privée, utilisée dans HTTPS, les emails sécurisés et les transactions bancaires en ligne.",
+    "choices": ["Le chiffrement symétrique", "Le hachage MD5", "Le chiffrement asymétrique", "Le protocole FTP", "La stéganographie"],
+    "answer": 2
+  },
+  {
+    "id": "f36",
+    "text": "Ce philosophe allemand du XIXe siècle, auteur du 'Capital' et du 'Manifeste du Parti communiste' avec Friedrich Engels, a développé la théorie de la lutte des classes et l'analyse économique du capitalisme.",
+    "choices": ["Friedrich Nietzsche", "Georg Wilhelm Friedrich Hegel", "Ludwig Feuerbach", "Karl Marx", "Max Weber"],
+    "answer": 3
+  },
+  {
+    "id": "f37",
+    "text": "Ce fleuve africain, le deuxième plus long du monde, prend sa source dans les lacs africains, traverse dix pays dont l'Égypte, et se jette dans la Méditerranée en formant un delta fertile depuis l'Antiquité.",
+    "choices": ["Le Congo", "Le Niger", "Le Zambèze", "Le Nil", "L'Orange"],
+    "answer": 3
+  },
+  {
+    "id": "f38",
+    "text": "Cette invention de Johannes Gutenberg vers 1450 a révolutionné la diffusion du savoir en Europe, permis la Réforme protestante et la Renaissance, et est considérée comme l'une des innovations les plus importantes du millénaire.",
+    "choices": ["La boussole", "Le papier", "L'imprimerie à caractères mobiles", "La lunette astronomique", "La machine à vapeur"],
+    "answer": 2
+  },
+  {
+    "id": "f39",
+    "text": "Ce satellite naturel de la Terre, le seul astre sur lequel l'Homme a marché, est à l'origine des marées, de la stabilisation de l'axe terrestre et fait partie intégrante de toutes les mythologies humaines.",
+    "choices": ["Phobos", "Ganymède", "Europe", "Io", "La Lune"],
+    "answer": 4
+  },
+  {
+    "id": "f40",
+    "text": "Cette substance produite par les abeilles à partir du nectar des fleurs, composée principalement de fructose et de glucose, a des propriétés antibactériennes naturelles et ne se périme jamais si conservée correctement.",
+    "choices": ["La gelée royale", "La cire d'abeille", "Le miel", "La propolis", "Le pollen"],
+    "answer": 2
+  },
+  {
+    "id": "f41",
+    "text": "Ce physicien théoricien britannique, atteint de sclérose latérale amyotrophique depuis ses 21 ans, a formulé des théories sur les trous noirs et la cosmologie, et a écrit 'Une brève histoire du temps' vendu à plus de 10 millions d'exemplaires.",
+    "choices": ["Richard Feynman", "Roger Penrose", "Stephen Hawking", "Paul Dirac", "Freeman Dyson"],
+    "answer": 2
+  },
+  {
+    "id": "f42",
+    "text": "Ce mouvement artistique français de la fin du XIXe siècle, dont les représentants incluent Monet, Renoir et Degas, se caractérise par des touches de couleur vives, la capture des effets de lumière et une représentation du quotidien.",
+    "choices": ["Le fauvisme", "Le cubisme", "Le surréalisme", "L'impressionnisme", "Le réalisme"],
+    "answer": 3
+  },
+  {
+    "id": "f43",
+    "text": "Je suis le plus grand désert du monde par sa superficie totale, mais aussi le plus froid, couvrant presque entièrement un continent entier avec une épaisseur de glace pouvant atteindre 4 800 mètres.",
+    "choices": ["Le désert du Sahara", "Le désert de Gobi", "Le désert d'Arabie", "Le désert du Namib", "Le désert antarctique"],
+    "answer": 4
+  },
+  {
+    "id": "f44",
+    "text": "Ce génie de la Renaissance italienne, peintre de 'La Joconde' et 'La Cène', sculpteur, architecte, ingénieur et scientifique, est souvent cité comme le meilleur exemple de l'homme universel.",
+    "choices": ["Michelange", "Raphaël", "Donatello", "Sandro Botticelli", "Léonard de Vinci"],
+    "answer": 4
+  },
+  {
+    "id": "f45",
+    "text": "Cette réaction nucléaire qui alimente les étoiles, dont le Soleil, consiste à fusionner des noyaux légers en noyaux plus lourds en libérant une quantité d'énergie colossale, et constitue la recherche du Saint-Graal énergétique de l'humanité.",
+    "choices": ["La fission nucléaire", "La radioactivité alpha", "La fusion nucléaire", "La désintégration bêta", "La réaction en chaîne"],
+    "answer": 2
+  },
+  {
+    "id": "f46",
+    "text": "Cet empire médiéval fondé par Gengis Khan au XIIIe siècle était le plus grand empire contigu de l'histoire, s'étendant de la Corée au Danube et englobant une grande partie de l'Eurasie sous une même autorité.",
+    "choices": ["L'Empire ottoman", "L'Empire romain", "L'Empire mongol", "L'Empire perse", "L'Empire alexandrin"],
+    "answer": 2
+  },
+  {
+    "id": "f47",
+    "text": "Cette théorie scientifique proposée indépendamment par Charles Darwin et Alfred Russel Wallace explique la diversification du vivant par la sélection naturelle des individus les mieux adaptés à leur environnement.",
+    "choices": ["Le créationnisme", "Le lamarckisme", "Le catastrophisme", "La théorie de l'évolution", "L'épigenèse"],
+    "answer": 3
+  },
+  {
+    "id": "f48",
+    "text": "Ce chimiste et physicien français, pionnier de la microbiologie, a réfuté la génération spontanée, développé la vaccination contre la rage et le choléra des poules, et inventé le procédé de conservation qui porte son nom.",
+    "choices": ["Antoine Lavoisier", "Claude Bernard", "Louis Pasteur", "Charles Richet", "Émile Roux"],
+    "answer": 2
+  },
+  {
+    "id": "f49",
+    "text": "Ce monument antique situé sur l'Acropole d'Athènes, construit au Ve siècle avant J.-C. sous Périclès et dédié à la déesse Athéna, est considéré comme le symbole de la démocratie athénienne et du monde grec.",
+    "choices": ["Le Colisée", "L'Érechthéion", "Les Propylées", "Le Parthénon", "L'Odéon d'Hérode"],
+    "answer": 3
+  },
+  {
+    "id": "f50",
+    "text": "Ce mathématicien et physicien anglais du XVIIe siècle, auteur des 'Principia Mathematica', a formulé les lois de la gravitation universelle, du mouvement et a inventé le calcul différentiel simultanément à Leibniz.",
+    "choices": ["Robert Hooke", "Gottfried Wilhelm Leibniz", "Blaise Pascal", "René Descartes", "Isaac Newton"],
+    "answer": 4
+  }
+]

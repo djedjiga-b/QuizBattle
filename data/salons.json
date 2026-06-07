@@ -1,0 +1,111 @@
+[
+    {
+        "id": "69da7def037b33.38314552",
+        "name": "battle1",
+        "creator_id": "69da769ee2f712.86664341",
+        "status": "playing",
+        "players": [
+            "69da769ee2f712.86664341",
+            "69da7ddf1d1464.69490602"
+        ],
+        "game_id": "69da7e068f6488.78905580",
+        "created_at": 1775926767
+    },
+    {
+        "id": "69da8445679bd9.58224748",
+        "name": "battle1",
+        "creator_id": "69da769ee2f712.86664341",
+        "status": "playing",
+        "players": [
+            "69da769ee2f712.86664341",
+            "69da7ddf1d1464.69490602"
+        ],
+        "game_id": "69da844aa47cf5.48288984",
+        "created_at": 1775928389
+    },
+    {
+        "id": "69da85e4865b19.42710252",
+        "name": "battle1",
+        "creator_id": "69da7ddf1d1464.69490602",
+        "status": "playing",
+        "players": [
+            "69da7ddf1d1464.69490602",
+            "69da769ee2f712.86664341"
+        ],
+        "game_id": "69da85e9767fc5.46209070",
+        "created_at": 1775928804
+    },
+    {
+        "id": "69da8c2967b569.39384373",
+        "name": "battlee",
+        "creator_id": "69da7ddf1d1464.69490602",
+        "status": "playing",
+        "players": [
+            "69da7ddf1d1464.69490602",
+            "69da769ee2f712.86664341"
+        ],
+        "game_id": "69da8c33577550.82583386",
+        "created_at": 1775930409
+    },
+    {
+        "id": "69da8ced980c50.39899904",
+        "name": "battle",
+        "creator_id": "69da769ee2f712.86664341",
+        "status": "playing",
+        "players": [
+            "69da769ee2f712.86664341",
+            "69da7ddf1d1464.69490602"
+        ],
+        "game_id": "69da8cf2ddd616.11840446",
+        "created_at": 1775930605
+    },
+    {
+        "id": "69da8db0a10508.96488974",
+        "name": "battle1",
+        "creator_id": "69da7ddf1d1464.69490602",
+        "status": "playing",
+        "players": [
+            "69da7ddf1d1464.69490602",
+            "69da769ee2f712.86664341",
+            "69da8d7002e028.75003069",
+            "69da8d963c3975.90341216"
+        ],
+        "game_id": "69da8df4e14e09.77908925",
+        "created_at": 1775930800
+    },
+    {
+        "id": "69da9143e37c93.83003173",
+        "name": "battle1",
+        "creator_id": "69da7ddf1d1464.69490602",
+        "status": "playing",
+        "players": [
+            "69da7ddf1d1464.69490602",
+            "69da769ee2f712.86664341",
+            "69da8d7002e028.75003069",
+            "69da8d963c3975.90341216"
+        ],
+        "game_id": "69da914f6303d0.90478332",
+        "created_at": 1775931715
+    },
+    {
+        "id": "69dba4a780e386.98785800",
+        "name": "lll",
+        "creator_id": "69da769ee2f712.86664341",
+        "status": "playing",
+        "players": [
+            "69da7ddf1d1464.69490602",
+            "69da769ee2f712.86664341"
+        ],
+        "game_id": "69dbc2c9534df3.50466905",
+        "created_at": 1776002215
+    },
+    {
+        "id": "69dee44546b308.07509433",
+        "name": "dsgsdg",
+        "creator_id": "69da769ee2f712.86664341",
+        "status": "waiting",
+        "players": [],
+        "game_id": null,
+        "created_at": 1776215109
+    }
+]

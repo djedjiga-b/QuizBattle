@@ -1,0 +1,602 @@
+[
+  {
+    "id": "e1",
+    "text": "Je suis le plus grand mammifère terrestre, avec de longues défenses en ivoire et une trompe, symbole de sagesse en Asie et en Afrique, je pèse jusqu'à 6 tonnes.",
+    "choices": ["Le rhinocéros", "L'hippopotame", "La girafe", "L'éléphant", "Le bison"],
+    "answer": 3
+  },
+  {
+    "id": "e2",
+    "text": "Peinte par Léonard de Vinci au début du XVIe siècle, cette femme au sourire énigmatique est exposée au musée du Louvre à Paris et est l'œuvre d'art la plus visitée au monde.",
+    "choices": ["La Nuit étoilée", "La Joconde", "La Vénus de Milo", "Le Cri", "La Liberté guidant le peuple"],
+    "answer": 1
+  },
+  {
+    "id": "e3",
+    "text": "Cette tour de métal construite par Gustave Eiffel pour l'Exposition universelle de 1889 est devenue le monument le plus visité de France et le symbole de Paris.",
+    "choices": ["Le Big Ben", "La Tour de Pise", "La Tour Eiffel", "La Sagrada Familia", "L'Arc de Triomphe"],
+    "answer": 2
+  },
+  {
+    "id": "e4",
+    "text": "Je suis la planète rouge, quatrième du système solaire, avec deux petites lunes nommées Phobos et Deimos, et la cible des futures missions habitées de la NASA et de SpaceX.",
+    "choices": ["Vénus", "Jupiter", "Saturne", "Mars", "Mercure"],
+    "answer": 3
+  },
+  {
+    "id": "e5",
+    "text": "Cet instrument de musique à cordes frottées, joué avec un archet, est au cœur de l'orchestre symphonique et fut porté à son sommet par Niccolò Paganini au XIXe siècle.",
+    "choices": ["La guitare", "Le violoncelle", "L'alto", "La harpe", "Le violon"],
+    "answer": 4
+  },
+  {
+    "id": "e6",
+    "text": "Cette ville italienne unique au monde est entièrement construite sur l'eau, reliée par des canaux et des ponts, parcourue par des gondoles, et menacée par la montée des eaux.",
+    "choices": ["Naples", "Florence", "Rome", "Gênes", "Venise"],
+    "answer": 4
+  },
+  {
+    "id": "e7",
+    "text": "Je suis le fruit tropical jaune le plus consommé dans le monde, riche en potassium, que l'on épluche facilement et qui fait la joie des singes comme des sportifs.",
+    "choices": ["La mangue", "L'ananas", "La papaye", "La banane", "La goyave"],
+    "answer": 3
+  },
+  {
+    "id": "e8",
+    "text": "Inventé par les frères Orville et Wilbur Wright lors de leur premier vol réussi en 1903 à Kitty Hawk, cet engin motorisé a totalement transformé les voyages longue distance.",
+    "choices": ["Le dirigeable", "L'hélicoptère", "L'avion", "Le planeur", "La fusée"],
+    "answer": 2
+  },
+  {
+    "id": "e9",
+    "text": "Ce sport collectif oppose deux équipes de onze joueurs, pratiqué sur un gazon avec un ballon rond, c'est le sport le plus populaire de la planète avec des milliards de fans.",
+    "choices": ["Le rugby", "Le handball", "Le basketball", "Le football", "Le volleyball"],
+    "answer": 3
+  },
+  {
+    "id": "e10",
+    "text": "Cette scientifique polonaise naturalisée française, première femme à obtenir le Prix Nobel, l'a remporté deux fois, en physique et en chimie, pour la découverte du radium et du polonium.",
+    "choices": ["Rosalind Franklin", "Ada Lovelace", "Marie Curie", "Hedy Lamarr", "Lise Meitner"],
+    "answer": 2
+  },
+  {
+    "id": "e11",
+    "text": "Je suis le plus long fleuve du monde, traversant l'Afrique sur plus de 6 600 kilomètres du lac Victoria jusqu'à la mer Méditerranée, berceau de l'une des plus grandes civilisations antiques.",
+    "choices": ["L'Amazone", "Le Congo", "Le Mississippi", "Le Nil", "Le Yangtsé"],
+    "answer": 3
+  },
+  {
+    "id": "e12",
+    "text": "Cette boisson chaude préparée à partir de grains torréfiés, originaire d'Éthiopie, est la deuxième matière première la plus échangée dans le monde après le pétrole, consommée en tasse le matin.",
+    "choices": ["Le thé", "Le cacao", "Le café", "La chicorée", "Le maté"],
+    "answer": 2
+  },
+  {
+    "id": "e13",
+    "text": "Cet écrivain et médecin écossais du XIXe siècle a créé Sherlock Holmes, le détective le plus célèbre de la littérature, vivant au 221b Baker Street à Londres.",
+    "choices": ["Agatha Christie", "Edgar Allan Poe", "Georges Simenon", "Arthur Conan Doyle", "Dashiell Hammett"],
+    "answer": 3
+  },
+  {
+    "id": "e14",
+    "text": "Je suis la capitale fédérale de l'Australie, souvent confondue avec Sydney ou Melbourne, construite spécialement entre les deux grandes villes pour servir de capitale politique du pays.",
+    "choices": ["Brisbane", "Perth", "Darwin", "Adelaide", "Canberra"],
+    "answer": 4
+  },
+  {
+    "id": "e15",
+    "text": "Cet animal noir et blanc originaire de Chine, classé espèce en danger, se nourrit quasi exclusivement de bambou et est devenu le symbole mondial de la conservation de la nature.",
+    "choices": ["Le koala", "Le panda roux", "Le panda géant", "Le zèbre", "Le raton laveur"],
+    "answer": 2
+  },
+  {
+    "id": "e16",
+    "text": "Ce compositeur allemand sourd à la fin de sa vie a composé neuf symphonies dont la célèbre Neuvième avec l'Ode à la Joie, devenue l'hymne de l'Union Européenne.",
+    "choices": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert", "Ludwig van Beethoven", "Frédéric Chopin"],
+    "answer": 3
+  },
+  {
+    "id": "e17",
+    "text": "Je suis le plus petit pays du monde, situé à l'intérieur de Rome en Italie, avec une superficie de 0,44 km², gouverné par le Pape et reconnu comme État indépendant.",
+    "choices": ["Monaco", "Saint-Marin", "Le Vatican", "Andorre", "Liechtenstein"],
+    "answer": 2
+  },
+  {
+    "id": "e18",
+    "text": "Ce chimiste et physicien français du XIXe siècle a inventé la pasteurisation et le vaccin contre la rage, révolutionnant la médecine moderne et sauvant des millions de vies.",
+    "choices": ["Alexandre Fleming", "Louis Pasteur", "René Laennec", "Claude Bernard", "Émile Roux"],
+    "answer": 1
+  },
+  {
+    "id": "e19",
+    "text": "Ce sport d'hiver olympique consiste à dévaler une pente enneigée sur deux longues lattes fixées aux pieds, inventé par les peuples nordiques il y a plusieurs millénaires.",
+    "choices": ["Le snowboard", "Le biathlon", "Le bobsleigh", "Le ski alpin", "Le curling"],
+    "answer": 3
+  },
+  {
+    "id": "e20",
+    "text": "Je suis la structure en double hélice qui contient le code génétique de tous les êtres vivants, découverte en 1953 par Watson et Crick grâce aux travaux de Rosalind Franklin.",
+    "choices": ["L'ARN", "L'ADN", "La protéine", "Le chromosome", "L'enzyme"],
+    "answer": 1
+  },
+  {
+    "id": "e21",
+    "text": "Je suis la plus haute montagne du monde avec 8 849 mètres d'altitude, située dans l'Himalaya à la frontière du Népal et du Tibet, grimpée pour la première fois en 1953.",
+    "choices": ["Le K2", "Le Kangchenjunga", "Le Mont Blanc", "L'Everest", "Le Lhotse"],
+    "answer": 3
+  },
+  {
+    "id": "e22",
+    "text": "Ce reptile géant préhistorique, le plus grand prédateur terrestre ayant jamais existé, mesure jusqu'à 12 mètres et régnait sur la Terre il y a 66 millions d'années avant une extinction massive.",
+    "choices": ["Le Vélociraptor", "Le Diplodocus", "Le Tyrannosaure Rex", "Le Tricératops", "Le Ptéranodon"],
+    "answer": 2
+  },
+  {
+    "id": "e23",
+    "text": "Cette planète géante gazeuse est la plus grande du système solaire, dotée d'une grande tache rouge qui est en réalité une tempête persistante depuis des siècles, entourée de 95 lunes connues.",
+    "choices": ["Saturne", "Neptune", "Uranus", "Jupiter", "Vénus"],
+    "answer": 3
+  },
+  {
+    "id": "e24",
+    "text": "Ce célèbre magicien et illusionniste américain du début du XXe siècle était connu pour ses évasions spectaculaires de menottes, caissons remplis d'eau et camisoles de force.",
+    "choices": ["David Copperfield", "Harry Houdini", "David Blaine", "Penn Jillette", "Lance Burton"],
+    "answer": 1
+  },
+  {
+    "id": "e25",
+    "text": "Je suis la capitale de l'Espagne, ville la plus peuplée du pays avec plus de 3 millions d'habitants, siège du gouvernement et du célèbre musée du Prado, fondé en 1819.",
+    "choices": ["Barcelone", "Séville", "Valence", "Madrid", "Bilbao"],
+    "answer": 3
+  },
+  {
+    "id": "e26",
+    "text": "Ce génie de la Renaissance italienne, à la fois peintre, sculpteur, architecte et ingénieur, a peint le plafond de la chapelle Sixtine et sculpté le David, chef-d'œuvre de Florence.",
+    "choices": ["Léonard de Vinci", "Raphaël", "Botticelli", "Le Caravage", "Michel-Ange"],
+    "answer": 4
+  },
+  {
+    "id": "e27",
+    "text": "Je suis le métal précieux jaune utilisé comme réserve de valeur depuis des millénaires, symbole de richesse et de luxe, dont le symbole chimique est Au et le numéro atomique 79.",
+    "choices": ["L'argent", "Le platine", "Le cuivre", "L'or", "Le palladium"],
+    "answer": 3
+  },
+  {
+    "id": "e28",
+    "text": "Cet écrivain français du XIXe siècle a créé des personnages inoubliables comme Jean Valjean dans Les Misérables et Quasimodo dans Notre-Dame de Paris, symbole du romantisme français.",
+    "choices": ["Émile Zola", "Honoré de Balzac", "Alexandre Dumas", "Victor Hugo", "Gustave Flaubert"],
+    "answer": 3
+  },
+  {
+    "id": "e29",
+    "text": "Ce sport individuel pratiqué dans une piscine consiste à se propulser dans l'eau grâce à des mouvements coordonnés des bras et des jambes, discipline phare des Jeux Olympiques.",
+    "choices": ["L'aviron", "Le plongeon", "La natation synchronisée", "La natation", "Le water-polo"],
+    "answer": 3
+  },
+  {
+    "id": "e30",
+    "text": "Je suis le pays le plus grand du monde par sa superficie, couvrant plus de 17 millions de km², s'étendant sur 11 fuseaux horaires de l'Europe jusqu'au Pacifique, avec Moscou pour capitale.",
+    "choices": ["Le Canada", "Les États-Unis", "La Chine", "Le Brésil", "La Russie"],
+    "answer": 4
+  },
+  {
+    "id": "e31",
+    "text": "Cette invention de Johannes Gutenberg vers 1450 a révolutionné la diffusion du savoir en Europe en permettant la reproduction rapide de textes, mettant fin au monopole des copistes.",
+    "choices": ["Le télégraphe", "L'imprimerie", "Le papier", "La photocopie", "L'écriture cunéiforme"],
+    "answer": 1
+  },
+  {
+    "id": "e32",
+    "text": "Je suis la langue la plus parlée au monde avec plus de 1,3 milliard de locuteurs natifs, langue officielle de la Chine, écrite avec des caractères idéographiques millénaires.",
+    "choices": ["L'hindi", "L'espagnol", "L'arabe", "Le mandarin", "L'anglais"],
+    "answer": 3
+  },
+  {
+    "id": "e33",
+    "text": "Ce physicien britannique a formulé les lois de la gravitation universelle et du mouvement, fondements de la mécanique classique, après observation de la chute d'une pomme selon la légende.",
+    "choices": ["Albert Einstein", "Galileo Galilei", "Isaac Newton", "Michael Faraday", "Stephen Hawking"],
+    "answer": 2
+  },
+  {
+    "id": "e34",
+    "text": "Je suis l'organe central du système circulatoire humain, composé de quatre cavités, qui pompe le sang dans tout le corps environ 100 000 fois par jour sans jamais s'arrêter.",
+    "choices": ["Le poumon", "Le foie", "Le cerveau", "Le cœur", "Le rein"],
+    "answer": 3
+  },
+  {
+    "id": "e35",
+    "text": "Cette muraille de pierre longue de plus de 21 000 kilomètres, construite sur plusieurs dynasties pour protéger la Chine des invasions du nord, est l'une des plus grandes œuvres de l'humanité.",
+    "choices": ["La muraille de Berlin", "Le mur d'Hadrien", "La Grande Muraille de Chine", "Les remparts d'Avila", "La muraille de Constantinople"],
+    "answer": 2
+  },
+  {
+    "id": "e36",
+    "text": "Ce mammifère marin à sang chaud, le plus grand animal ayant jamais existé sur Terre avec jusqu'à 30 mètres de long, communique par chants et migre sur des milliers de kilomètres.",
+    "choices": ["Le grand requin blanc", "Le cachalot", "Le dauphin", "La baleine bleue", "L'orque"],
+    "answer": 3
+  },
+  {
+    "id": "e37",
+    "text": "Je suis la capitale de l'Allemagne, ville divisée par un célèbre mur de 1961 à 1989, aujourd'hui métropole culturelle de 3,7 millions d'habitants au cœur de l'Europe.",
+    "choices": ["Munich", "Hambourg", "Francfort", "Berlin", "Cologne"],
+    "answer": 3
+  },
+  {
+    "id": "e38",
+    "text": "Ce plat traditionnel italien à base de pâte aplatie, garnie de sauce tomate, fromage et divers ingrédients, cuit au four, est devenu l'un des mets les plus populaires du monde entier.",
+    "choices": ["Les lasagnes", "La pizza", "Les raviolis", "Le risotto", "Les gnocchis"],
+    "answer": 1
+  },
+  {
+    "id": "e39",
+    "text": "Je suis le gaz le plus abondant dans l'atmosphère terrestre, représentant environ 78% de l'air que nous respirons, incolore et inodore, utilisé dans la fabrication d'engrais.",
+    "choices": ["L'oxygène", "Le dioxyde de carbone", "L'azote", "L'argon", "L'hydrogène"],
+    "answer": 2
+  },
+  {
+    "id": "e40",
+    "text": "Cette saga littéraire de J.K. Rowling, adaptée en huit films, raconte les aventures d'un jeune sorcier dans une école de magie nommée Poudlard, vendue à plus de 500 millions d'exemplaires.",
+    "choices": ["Le Seigneur des Anneaux", "Les Chroniques de Narnia", "Twilight", "Harry Potter", "Eragon"],
+    "answer": 3
+  },
+  {
+    "id": "e41",
+    "text": "Je suis la capitale du Japon, mégapole de plus de 37 millions d'habitants dans son aire urbaine, la plus grande ville du monde, connue pour sa modernité, sa gastronomie et ses temples.",
+    "choices": ["Osaka", "Kyoto", "Séoul", "Tokyo", "Shanghai"],
+    "answer": 3
+  },
+  {
+    "id": "e42",
+    "text": "Ce tableau de Vincent van Gogh peint en 1889, représentant un ciel nocturne tourbillonnant au-dessus d'un village, est l'une des œuvres les plus reproduites au monde.",
+    "choices": ["Les Tournesols", "La Chambre à Arles", "Les Mangeurs de pommes de terre", "La Nuit étoilée", "L'Autoportrait à l'oreille coupée"],
+    "answer": 3
+  },
+  {
+    "id": "e43",
+    "text": "Je suis le continent le plus chaud et le plus sec de la planète, couvrant environ 30% de la superficie terrestre, traversé par le plus long désert du monde, le Sahara.",
+    "choices": ["L'Asie", "L'Amérique du Sud", "L'Australie", "L'Afrique", "L'Europe"],
+    "answer": 3
+  },
+  {
+    "id": "e44",
+    "text": "Ce personnage fictif créé par Miguel de Cervantes au XVIIe siècle, chevalier errant qui combat des moulins à vent en les prenant pour des géants, est le héros du premier roman moderne.",
+    "choices": ["Roméo", "Hamlet", "Don Quichotte", "Faust", "Robinson Crusoé"],
+    "answer": 2
+  },
+  {
+    "id": "e45",
+    "text": "Je suis la plus grande barrière de corail du monde, s'étendant sur 2 300 km le long des côtes du Queensland en Australie, visible depuis l'espace et classée patrimoine mondial de l'UNESCO.",
+    "choices": ["La barrière de corail des Maldives", "La barrière de corail de Belize", "La Grande Barrière de Corail", "La barrière de corail de la mer Rouge", "La barrière de corail des Philippines"],
+    "answer": 2
+  },
+  {
+    "id": "e46",
+    "text": "Ce compositeur autrichien prodige, né à Salzbourg en 1756, a composé plus de 600 œuvres dont des opéras, symphonies et concertos avant de mourir à seulement 35 ans.",
+    "choices": ["Franz Schubert", "Joseph Haydn", "Antonio Vivaldi", "Georg Friedrich Händel", "Wolfgang Amadeus Mozart"],
+    "answer": 4
+  },
+  {
+    "id": "e47",
+    "text": "Je suis le fleuve le plus long d'Amérique du Sud, traversant la forêt amazonienne sur environ 6 400 km, déversant le plus grand volume d'eau douce au monde dans l'Atlantique.",
+    "choices": ["Le Paraná", "L'Orénoque", "Le São Francisco", "L'Amazone", "Le Río de la Plata"],
+    "answer": 3
+  },
+  {
+    "id": "e48",
+    "text": "Cet astronaute américain a été le premier être humain à marcher sur la Lune le 21 juillet 1969 lors de la mission Apollo 11, prononçant la célèbre phrase sur le petit pas.",
+    "choices": ["Buzz Aldrin", "Youri Gagarine", "John Glenn", "Neil Armstrong", "Michael Collins"],
+    "answer": 3
+  },
+  {
+    "id": "e49",
+    "text": "Je suis un insecte social vivant en colonie, capable de porter 50 fois mon propre poids, dont l'espèce la plus connue est la fourmi charpentière, présente sur tous les continents sauf l'Antarctique.",
+    "choices": ["Le termite", "L'abeille", "La guêpe", "La fourmi", "Le frelon"],
+    "answer": 3
+  },
+  {
+    "id": "e50",
+    "text": "Cette compétition sportive internationale réunit tous les quatre ans les meilleurs athlètes du monde, créée dans l'Antiquité grecque et relancée par Pierre de Coubertin en 1896 à Athènes.",
+    "choices": ["La Coupe du Monde", "Les Championnats du Monde", "Les Jeux Olympiques", "Les Jeux du Commonwealth", "Les Jeux Panaméricains"],
+    "answer": 2
+  },
+  {
+    "id": "e51",
+    "text": "Je suis le plus grand océan du monde, couvrant plus de 165 millions de km², bordant l'Asie, l'Australie, les Amériques et renfermant la fosse des Mariannes, point le plus profond du globe.",
+    "choices": ["L'océan Atlantique", "L'océan Indien", "L'océan Arctique", "L'océan Antarctique", "L'océan Pacifique"],
+    "answer": 4
+  },
+  {
+    "id": "e52",
+    "text": "Ce dirigeant révolutionnaire cubain a pris le pouvoir en 1959, défiant les États-Unis pendant plus de cinq décennies dans la guerre froide, et a gouverné l'île jusqu'en 2008.",
+    "choices": ["Ernesto Che Guevara", "Hugo Chavez", "Simon Bolívar", "Fidel Castro", "Salvador Allende"],
+    "answer": 3
+  },
+  {
+    "id": "e53",
+    "text": "Je suis la monnaie unique européenne adoptée par 20 pays de l'Union Européenne, lancée le 1er janvier 1999 pour les transactions financières et en circulation physique depuis 2002.",
+    "choices": ["Le franc", "La livre sterling", "Le florin", "Le mark", "L'euro"],
+    "answer": 4
+  },
+  {
+    "id": "e54",
+    "text": "Ce célèbre personnage de bande dessinée belge, petit reporter au toupet blond accompagné de son chien Milou et du capitaine Haddock, a été créé par Hergé en 1929.",
+    "choices": ["Lucky Luke", "Astérix", "Gaston Lagaffe", "Tintin", "Blake et Mortimer"],
+    "answer": 3
+  },
+  {
+    "id": "e55",
+    "text": "Je suis la plus grande île du monde, avec 2,16 millions de km², territoire autonome du Danemark, couverte à 80% par une calotte glaciaire, habitée par seulement 56 000 personnes.",
+    "choices": ["L'Islande", "Bornéo", "Madagascar", "La Nouvelle-Guinée", "Le Groenland"],
+    "answer": 4
+  },
+  {
+    "id": "e56",
+    "text": "Cet inventeur américain prolifique, détenteur de plus de 1 000 brevets, a mis au point la phonographe, le cinématographe et a perfectionné l'ampoule électrique à incandescence.",
+    "choices": ["Nikola Tesla", "Alexander Graham Bell", "Thomas Edison", "Benjamin Franklin", "George Westinghouse"],
+    "answer": 2
+  },
+  {
+    "id": "e57",
+    "text": "Je suis le symbole chimique de l'eau, formé de deux atomes d'hydrogène et d'un atome d'oxygène, indispensable à toute forme de vie connue sur notre planète et dans l'univers.",
+    "choices": ["CO2", "NaCl", "O2", "H2O", "CH4"],
+    "answer": 3
+  },
+  {
+    "id": "e58",
+    "text": "Cette série de romans de fantasy de J.R.R. Tolkien, adaptée en trilogie cinématographique par Peter Jackson, raconte la quête pour détruire un anneau maléfique dans la Terre du Milieu.",
+    "choices": ["Game of Thrones", "Les Chroniques de Narnia", "Eragon", "Le Seigneur des Anneaux", "Wheel of Time"],
+    "answer": 3
+  },
+  {
+    "id": "e59",
+    "text": "Je suis la capital du Brésil, construite de toutes pièces au cœur du pays et inaugurée en 1960 par le président Kubitschek, souvent confondue avec Rio de Janeiro ou São Paulo.",
+    "choices": ["Belo Horizonte", "Salvador", "Porto Alegre", "Manaus", "Brasília"],
+    "answer": 4
+  },
+  {
+    "id": "e60",
+    "text": "Cet animal, le plus rapide sur terre, peut atteindre 110 km/h sur de courtes distances, reconnaissable à ses taches noires sur fond jaune-ocre, natif des savanes africaines.",
+    "choices": ["Le lion", "Le léopard", "La panthère", "Le guépard", "L'hyène"],
+    "answer": 3
+  },
+  {
+    "id": "e61",
+    "text": "Je suis le processus biologique par lequel les plantes vertes convertissent la lumière solaire, l'eau et le CO2 en glucose et en oxygène, base de toute la chaîne alimentaire terrestre.",
+    "choices": ["La respiration", "La fermentation", "La photosynthèse", "La transpiration", "La germination"],
+    "answer": 2
+  },
+  {
+    "id": "e62",
+    "text": "Ce réseau social fondé par Mark Zuckerberg en 2004 dans une chambre d'université de Harvard est devenu la plus grande plateforme de médias sociaux au monde avec plus de 3 milliards d'utilisateurs.",
+    "choices": ["Twitter", "Instagram", "YouTube", "TikTok", "Facebook"],
+    "answer": 4
+  },
+  {
+    "id": "e63",
+    "text": "Je suis le plus haut volcan actif du monde avec 6 893 mètres d'altitude, situé dans les Andes en Argentine, ayant connu sa dernière éruption importante en 1993.",
+    "choices": ["Le Vésuve", "L'Etna", "Le Kilauea", "L'Ojos del Salado", "Le Mont Ojos"],
+    "answer": 3
+  },
+  {
+    "id": "e64",
+    "text": "Ce droit fondamental accordé à tous les citoyens d'un pays démocratique leur permet de choisir leurs représentants politiques lors d'élections libres et secrètes.",
+    "choices": ["Le droit de grève", "La liberté d'expression", "Le droit de vote", "Le droit à l'éducation", "Le droit de propriété"],
+    "answer": 2
+  },
+  {
+    "id": "e65",
+    "text": "Je suis le célèbre physicien allemand né en 1879, auteur de la théorie de la relativité et de l'équation E=mc², lauréat du Nobel en 1921, réfugié aux États-Unis fuyant le nazisme.",
+    "choices": ["Max Planck", "Werner Heisenberg", "Niels Bohr", "Albert Einstein", "Erwin Schrödinger"],
+    "answer": 3
+  },
+  {
+    "id": "e66",
+    "text": "Cet instrument à vent en bois avec des clés métalliques, tenu horizontalement lors de son jeu, est l'un des plus aigus de l'orchestre et caractérise notamment la musique baroque.",
+    "choices": ["La clarinette", "Le hautbois", "La trompette", "La flûte traversière", "Le basson"],
+    "answer": 3
+  },
+  {
+    "id": "e67",
+    "text": "Je suis la principale fête chrétienne célébrée le 25 décembre, commémorant la naissance de Jésus-Christ, accompagnée de traditions comme le sapin, les cadeaux et le père Noël.",
+    "choices": ["Pâques", "La Pentecôte", "L'Épiphanie", "Noël", "La Toussaint"],
+    "answer": 3
+  },
+  {
+    "id": "e68",
+    "text": "Ce sport de raquette pratiqué sur un court divisé par un filet oppose deux ou quatre joueurs qui s'échangent une balle jaune, avec des tournois du Grand Chelem mondialement connus.",
+    "choices": ["Le badminton", "Le squash", "Le ping-pong", "Le tennis", "Le padel"],
+    "answer": 3
+  },
+  {
+    "id": "e69",
+    "text": "Je suis la monnaie officielle des États-Unis, la plus échangée au monde, symbole $ et devise de réserve internationale depuis la fin de la Seconde Guerre mondiale.",
+    "choices": ["La livre sterling", "Le franc suisse", "Le yen", "L'euro", "Le dollar"],
+    "answer": 4
+  },
+  {
+    "id": "e70",
+    "text": "Cet animal nocturne, le seul mammifère capable de voler, se repère dans l'obscurité grâce à l'écholocation, se nourrit principalement d'insectes et hiberne en hiver dans des caves.",
+    "choices": ["La chauve-souris", "Le hibou", "Le fourmilier", "Le polatouche", "La belette"],
+    "answer": 0
+  },
+  {
+    "id": "e71",
+    "text": "Je suis la capitale de la France et la ville la plus visitée au monde avec plus de 30 millions de touristes par an, connue pour la Tour Eiffel, le Louvre et les Champs-Élysées.",
+    "choices": ["Lyon", "Marseille", "Bordeaux", "Paris", "Toulouse"],
+    "answer": 3
+  },
+  {
+    "id": "e72",
+    "text": "Ce jeu de société inventé en Inde il y a plus de 1 500 ans, opposant deux joueurs sur un plateau de 64 cases noires et blanches avec des pièces aux mouvements spécifiques, est considéré comme le plus stratégique au monde.",
+    "choices": ["Les dames", "Le Go", "Les échecs", "Le backgammon", "Le mah-jong"],
+    "answer": 2
+  },
+  {
+    "id": "e73",
+    "text": "Je suis la plus longue frontière du monde, longue de 8 891 km, séparant le Canada et les États-Unis, deux pays voisins partageant la même langue dans plusieurs de leurs provinces.",
+    "choices": ["La frontière Russie-Kazakhstan", "La frontière Chine-Russie", "La frontière Canada-États-Unis", "La frontière Australie-Nouvelle-Zélande", "La frontière Argentine-Chili"],
+    "answer": 2
+  },
+  {
+    "id": "e74",
+    "text": "Ce fruit rouge à petites graines en surface, botaniquement une fausse baie, est le fruit frais le plus consommé en France, utilisé en confiture, en desserts et cultivé dans les jardins.",
+    "choices": ["La framboise", "La myrtille", "La cerise", "La fraise", "La groseille"],
+    "answer": 3
+  },
+  {
+    "id": "e75",
+    "text": "Je suis le processus géologique par lequel une montagne expulse de la lave, des cendres et des gaz depuis une ouverture dans la croûte terrestre, pouvant durer des heures ou des siècles.",
+    "choices": ["Un séisme", "Un tsunami", "Une éruption volcanique", "Une avalanche", "Un glissement de terrain"],
+    "answer": 2
+  },
+  {
+    "id": "e76",
+    "text": "Ce célèbre monument de l'Antiquité, l'une des sept merveilles du monde, était une statue de bronze de 32 mètres enjambant l'entrée du port de l'île de Rhodes en Grèce.",
+    "choices": ["Le Sphinx", "Le Colosse de Rhodes", "Les jardins de Babylone", "La statue de Zeus", "Le phare d'Alexandrie"],
+    "answer": 1
+  },
+  {
+    "id": "e77",
+    "text": "Je suis le premier élément du tableau périodique, le plus simple et le plus abondant dans l'univers, formant les étoiles et étant la base du futur carburant vert.",
+    "choices": ["L'hélium", "Le lithium", "L'oxygène", "L'hydrogène", "Le carbone"],
+    "answer": 3
+  },
+  {
+    "id": "e78",
+    "text": "Ce jeu vidéo de Nintendo mettant en scène un plombier moustachu en salopette rouge sautant sur des plateformes et combattant des monstres champignons est l'une des franchises les plus vendues.",
+    "choices": ["Sonic", "Crash Bandicoot", "Spyro", "Mega Man", "Mario"],
+    "answer": 4
+  },
+  {
+    "id": "e79",
+    "text": "Je suis la fête nationale française célébrée le 14 juillet commémorant la prise de la Bastille en 1789, symbole du début de la Révolution française et de la fin de la monarchie absolue.",
+    "choices": ["Le 8 mai", "Le 11 novembre", "Le 14 juillet", "Le 1er mai", "Le 25 août"],
+    "answer": 2
+  },
+  {
+    "id": "e80",
+    "text": "Ce mammifère marin d'une intelligence remarquable, vivant en groupes appelés pods, communique par sifflements et clics, est utilisé dans les spectacles aquatiques et interagit avec les plongeurs.",
+    "choices": ["Le phoque", "L'otarie", "Le dauphin", "Le morse", "Le béluga"],
+    "answer": 2
+  },
+  {
+    "id": "e81",
+    "text": "Je suis la capitale de l'Italie, ville éternelle fondée selon la tradition en 753 avant J.-C., contenant en son sein un État indépendant et abritant le Colisée, la fontaine de Trevi et le Panthéon.",
+    "choices": ["Florence", "Venise", "Milan", "Rome", "Naples"],
+    "answer": 3
+  },
+  {
+    "id": "e82",
+    "text": "Cette peinture de Edvard Munch réalisée en 1893, représentant un personnage au visage allongé tenant ses joues avec les mains devant un ciel orange tourbillonnant, est un symbole de l'angoisse.",
+    "choices": ["La Persistance de la mémoire", "American Gothic", "Le Cri", "Saturn dévorant son fils", "La Naissance de Vénus"],
+    "answer": 2
+  },
+  {
+    "id": "e83",
+    "text": "Je suis la boisson alcoolisée obtenue par distillation de la canne à sucre ou de la mélasse, originaire des Caraïbes, base du mojito, du daiquiri et du ti-punch antillais.",
+    "choices": ["La tequila", "La vodka", "Le whisky", "Le rhum", "Le gin"],
+    "answer": 3
+  },
+  {
+    "id": "e84",
+    "text": "Ce célèbre acteur britannique, connu pour son rôle de James Bond dans 007, a joué dans 17 films de la saga de 1962 à 1971, devenant le premier visage de l'espion britannique.",
+    "choices": ["Roger Moore", "Pierce Brosnan", "Daniel Craig", "Sean Connery", "Timothy Dalton"],
+    "answer": 3
+  },
+  {
+    "id": "e85",
+    "text": "Je suis le plus profond lac du monde avec 1 642 mètres de profondeur, situé en Sibérie, contenant environ 20% des réserves mondiales d'eau douce non gelée.",
+    "choices": ["Le lac Victoria", "Le lac Titicaca", "Le lac Baïkal", "La mer Caspienne", "Le lac Supérieur"],
+    "answer": 2
+  },
+  {
+    "id": "e86",
+    "text": "Cet instrument de musique à clavier dont les touches noires et blanches actionnent des marteaux frappant des cordes, inventé vers 1700 par Bartolomeo Cristofori, remplace le clavecin.",
+    "choices": ["L'orgue", "Le clavecin", "Le piano", "L'accordéon", "Le synthétiseur"],
+    "answer": 2
+  },
+  {
+    "id": "e87",
+    "text": "Je suis la capitale du Canada, souvent confondue avec Toronto ou Montréal, ville bilingue de 1,4 million d'habitants accueillant le Parlement fédéral et les ambassades étrangères.",
+    "choices": ["Vancouver", "Calgary", "Québec", "Ottawa", "Montréal"],
+    "answer": 3
+  },
+  {
+    "id": "e88",
+    "text": "Ce légume-racine orange, riche en bêta-carotène précurseur de la vitamine A, était cultivé en Afghanistan il y a 5 000 ans sous des formes pourpres et jaunes avant d'être orangé.",
+    "choices": ["Le navet", "Le panais", "La betterave", "La carotte", "Le radis"],
+    "answer": 3
+  },
+  {
+    "id": "e89",
+    "text": "Je suis l'arachnide qui tisse des toiles de soie pour capturer ses proies, présente sur tous les continents sauf l'Antarctique, avec plus de 45 000 espèces recensées, utile pour l'équilibre des écosystèmes.",
+    "choices": ["Le scorpion", "L'araignée", "Le mille-pattes", "Le crabe", "L'acarien"],
+    "answer": 1
+  },
+  {
+    "id": "e90",
+    "text": "Ce célèbre dictateur allemand, arrivé au pouvoir en 1933, a déclenché la Seconde Guerre mondiale et ordonné le génocide de six millions de Juifs lors de la Shoah, se suicidant en 1945.",
+    "choices": ["Benito Mussolini", "Joseph Staline", "Francisco Franco", "Adolf Hitler", "Hirohito"],
+    "answer": 3
+  },
+  {
+    "id": "e91",
+    "text": "Je suis la vitesse de la lumière dans le vide, environ 300 000 kilomètres par seconde, constante fondamentale de la physique notée 'c', servant de limite absolue à la vitesse de toute chose.",
+    "choices": ["10 000 km/s", "150 000 km/s", "300 000 km/s", "500 000 km/s", "1 000 000 km/s"],
+    "answer": 2
+  },
+  {
+    "id": "e92",
+    "text": "Ce sport de combat japonais codifié au XIXe siècle, pratiqué pieds nus sur un tatami, utilise des coups de poing et de pied et des techniques de projection, devenu discipline olympique en 2021.",
+    "choices": ["Le judo", "L'aïkido", "Le karaté", "Le sumo", "Le kendo"],
+    "answer": 2
+  },
+  {
+    "id": "e93",
+    "text": "Je suis la capitale du Mexique, l'une des plus grandes métropoles au monde avec 22 millions d'habitants dans son agglomération, fondée sur les ruines de Tenochtitlan par les Aztèques.",
+    "choices": ["Guadalajara", "Monterrey", "Cancún", "Mexico", "Puebla"],
+    "answer": 3
+  },
+  {
+    "id": "e94",
+    "text": "Cet animal domestique, le plus populaire comme animal de compagnie en France, est réputé pour son ronronnement, son indépendance et son excellence à chasser les souris depuis l'Égypte ancienne.",
+    "choices": ["Le lapin", "Le hamster", "Le chien", "Le chat", "Le perroquet"],
+    "answer": 3
+  },
+  {
+    "id": "e95",
+    "text": "Je suis le premier président des États-Unis, général victorieux de la Révolution américaine et père fondateur de la nation, dont le portrait orne le billet d'un dollar.",
+    "choices": ["Benjamin Franklin", "Thomas Jefferson", "Abraham Lincoln", "John Adams", "George Washington"],
+    "answer": 4
+  },
+  {
+    "id": "e96",
+    "text": "Cette danse folklorique d'Espagne, née en Andalousie, mêle chant, guitare et claquements de talons dans un style passionné et dramatique, inscrite au patrimoine de l'UNESCO.",
+    "choices": ["La salsa", "Le fandango", "La bachata", "Le flamenco", "La sévillane"],
+    "answer": 3
+  },
+  {
+    "id": "e97",
+    "text": "Je suis le plus grand désert chaud du monde, couvrant 9,2 millions de km² à travers onze pays d'Afrique du Nord, avec des températures pouvant atteindre 58 degrés à l'ombre.",
+    "choices": ["Le désert d'Arabie", "Le désert de Gobi", "Le désert de Namib", "Le désert de Kalahari", "Le Sahara"],
+    "answer": 4
+  },
+  {
+    "id": "e98",
+    "text": "Ce chimiste suédois du XIXe siècle, inventeur de la dynamite et fondateur du prix qui porte son nom, a légué sa fortune à une fondation récompensant chaque année l'excellence scientifique.",
+    "choices": ["Svante Arrhenius", "Alfred Nobel", "Carl Scheele", "Jöns Jacob Berzelius", "Anders Celsius"],
+    "answer": 1
+  },
+  {
+    "id": "e99",
+    "text": "Je suis le symbole de la médecine, un bâton entouré de deux serpents et surmonté d'ailes, souvent confondu avec le caducée d'Hermès, utilisé pour identifier la profession médicale.",
+    "choices": ["La croix rouge", "Le caducée d'Asclépios", "L'étoile de vie", "La croix de Malte", "La fleur de lys"],
+    "answer": 1
+  },
+  {
+    "id": "e100",
+    "text": "Ce légume vert en forme de tête composée de nombreuses fleurs serrées, apporté en France par Catherine de Médicis au XVIe siècle, est riche en vitamine C et en antioxydants.",
+    "choices": ["Le chou-fleur", "Le brocoli", "Les choux de Bruxelles", "L'artichaut", "Le chou kale"],
+    "answer": 1
+  }
+]
